@@ -1,0 +1,12 @@
+# Large language models
+
+Source: Andrej Karpathy, [Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI). These are study notes from the video and its [searchable transcript](https://youtube2text.diguardia.org/v/deep-dive-into-llms-like-chatgpt-7xTGNNLPyMI). Use the timestamps to review the original.
+
+| Topic | What a good answer explains |
+| --- | --- |
+| [Tokenization, 07:47](https://www.youtube.com/watch?v=7xTGNNLPyMI&t=467s) | A tokenizer turns text into a sequence of IDs. A token can be a word, part of a word, punctuation or another unit. The model learns to operate on those token sequences. Word counts and token counts differ. |
+| [Pretraining and inference, 14:27–31:09](https://www.youtube.com/watch?v=7xTGNNLPyMI&t=867s) | In pretraining, the network learns by predicting the next token in examples and adjusting its parameters. At inference it computes probabilities for the next token from the current sequence. The decoding procedure selects a token, appends it, and repeats. Sampling can produce different answers from the same prompt. |
+| [Post-training, 59:23](https://www.youtube.com/watch?v=7xTGNNLPyMI&t=3563s) | A base model learns text continuation. Supervised fine-tuning on example conversations teaches it to respond in an assistant-like way. Later training can reward preferred or verifiably correct behaviour. This changes response tendencies and does not guarantee factual accuracy. |
+| [Hallucinations and tools, 1:20:32](https://www.youtube.com/watch?v=7xTGNNLPyMI&t=4832s) | Model parameters encode patterns learned during training. Current context can supply documents or tool results, such as a search result, that the model can use for this particular answer. Training-memory recall can be imprecise and the model can generate a fluent answer despite missing evidence. |
+| [Jagged capabilities, 2:04:53](https://www.youtube.com/watch?v=7xTGNNLPyMI&t=7493s) | Performance can differ markedly between tasks that seem equally hard to humans. Test the actual task with representative examples. Tool access can help on particular tasks and introduces a need to check inputs, results, and errors. |
+| [Reinforcement learning, 2:14:42](https://www.youtube.com/watch?v=7xTGNNLPyMI&t=8082s) | Verifiable tasks such as some maths or coding problems allow generated attempts to receive outcome-based rewards. For open-ended quality, human preferences or a learned reward model can provide a signal. A scoring proxy can reward behaviour that misses the real goal. |
