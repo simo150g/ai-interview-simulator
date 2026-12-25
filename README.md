@@ -14,6 +14,8 @@ The project files run from your computer and Codex handles the conversation. Use
 
 ## Website version
 
-Open the [GitHub Pages simulator](https://simo150g.github.io/ai-interview-simulator/). Use a Gemini API key from Google AI Studio. The website keeps the key in the current tab's memory and sends it only to Gemini. Answers are sent to Gemini for the second question and feedback. Select **Export transcript** after answering both questions.
+Open the [GitHub Pages simulator](https://simo150g.github.io/ai-interview-simulator/) and select **Start interview**. Gemini generates the follow-up question and final feedback. Select **Export transcript** after answering both questions.
+
+The published site embeds the Google Apps Script interview. Gemini requests run in Apps Script with a key stored in Script Properties. The repository and browser source do not contain the deployed key. The server caps usage at 40 model calls per UTC day. The interview does not store transcripts server-side.
 
 To run the optional Node server locally from this repository, use Node 22 or newer and start `node server.mjs` with `GEMINI_API_KEY` set in the server environment. Open `http://127.0.0.1:8780`. Set `GEMINI_MODEL` if your Google project needs a different model.

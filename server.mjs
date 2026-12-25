@@ -1,7 +1,7 @@
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
-import { askGemini, defaultModel, validTurn } from './docs/gemini.js';
+import { askGemini, defaultModel, validTurn } from './local-web/gemini.js';
 
 const assets = new Map([
   ['/', ['index.html', 'text/html; charset=utf-8']],
@@ -39,7 +39,7 @@ export function createInterviewServer({ apiKey, model = defaultModel, fetchModel
     if (request.method === 'GET' && asset) {
       const [file, type] = asset;
       response.writeHead(200, { 'Content-Type': type, 'X-Content-Type-Options': 'nosniff' });
-      response.end(await readFile(new URL("docs/" + file, import.meta.url)));
+      response.end(await readFile(new URL("local-web/" + file, import.meta.url)));
       return;
     }
     if (request.method !== 'POST' || request.url !== '/api/interview') {

@@ -3,44 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI interview practice</title>
+  <title>AI Job Interview Simulator</title>
   <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; background: #edf2ef; color: #172824; font: 1rem/1.6 system-ui, sans-serif; }
-    main { max-width: 46rem; margin: auto; padding: 3rem 1.25rem; }
-    h1 { font: 2.65rem/1.1 Georgia, serif; margin: 0 0 1.5rem; }
-    button { font: inherit; background: #14544b; color: white; border: 0; border-radius: .4rem; padding: .6rem 1rem; cursor: pointer; }
-    button:disabled { opacity: .6; cursor: wait; }
-    article, form { background: white; border: 1px solid #c9d6d1; border-radius: .6rem; padding: 1rem; margin: .85rem 0; }
-    article h2 { font-size: .95rem; margin: 0 0 .45rem; }
-    article p { white-space: pre-wrap; margin: 0; }
-    label { display: block; font-weight: 600; }
-    input, textarea { font: inherit; width: 100%; padding: .7rem; margin: .45rem 0; border: 1px solid #8da49e; border-radius: .4rem; resize: vertical; }
-    button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #147866; outline-offset: 3px; }
-    [hidden] { display: none; }
-    .hint { margin: 0 0 .75rem; }
-    [role=status] { min-height: 1.6em; color: #4a615b; }
+    body { margin: 0; color: #172824; background: #edf2ef; font: 1rem/1.5 system-ui, sans-serif; }
+    header { max-width: 46rem; margin: auto; padding: 1rem 1.25rem 0.6rem; }
+    a { color: #14544b; }
+    iframe { display: block; width: 100%; height: max(86vh, 37rem); border: 0; }
   </style>
-  <script src="interview.js" type="module"></script>
 </head>
 <body>
+  <header>
+    <a target="_blank" rel="noopener noreferrer" href="https://script.google.com/macros/s/AKfycbwxlJRv1pSq7X6K9IqQOuLW6dzX3QM9U9hFtWMBD3ZDOO3wRWH_klXH4lwBw7BW9eS-/exec">Open the interview in a new tab</a>
+  </header>
   <main>
-    <h1>AI interview practice</h1>
-    <p>Answer two questions about AI in business and get feedback after both answers.</p>
-    <div id="connection" hidden>
-      <label for="key">Gemini API key</label>
-      <input id="key" type="password" autocomplete="off" spellcheck="false" aria-describedby="connection-hint">
-      <p class="hint" id="connection-hint">Use a key from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a>. The key stays in this tab and is sent only to Google. Use fictional examples in your answers.</p>
-    </div>
-    <button id="start" type="button" disabled>Start interview</button>
-    <div id="transcript" aria-live="polite"></div>
-    <form id="answer-form" hidden>
-      <label for="answer">Your answer</label>
-      <textarea id="answer" rows="5" maxlength="4000" required></textarea>
-      <button id="send" type="submit">Submit answer</button>
-    </form>
-    <p id="status" role="status"></p>
-    <button id="export" type="button" hidden>Export transcript</button>
+    <iframe title="AI interview practice" src="https://script.google.com/macros/s/AKfycbwxlJRv1pSq7X6K9IqQOuLW6dzX3QM9U9hFtWMBD3ZDOO3wRWH_klXH4lwBw7BW9eS-/exec"></iframe>
   </main>
 </body>
 </html>
